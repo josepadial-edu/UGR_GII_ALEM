@@ -1,14 +1,40 @@
-# Linear Algebra and Mathematical Structures (UGR)
+# Linear Algebra and Mathematical Structures – UGR
 
-This is a repository for the Linear Algebra and Mathematical Structures subject that I took in my first year of the Bachelor's Degree in Computer Engineering at University of Granada (UGR). Here you can find the notes, exercises, exams and slides that I did for this subject.
+This repository contains coursework, exercises, and projects developed for the **Linear Algebra and Mathematical Structures** course, part of the **Bachelor’s Degree in Computer Science** at the **University of Granada (UGR)**.
 
-## Contents
+---
 
-- Notes: This folder contains the notes that I took for the Linear Algebra and Mathematical Structures subject. The notes cover the basics of linear algebra, matrices, vector spaces, etc.
-- Exercises: This folder contains the exercises that I did for the Linear Algebra and Mathematical Structures subject. The exercises are divided into different topics and levels of difficulty.
-- Exams: This folder contains the exams that I did for the Linear Algebra and Mathematical Structures subject. The exams are from different years and terms and include the solutions.
-- Slides: This folder contains the slides that I used for the Linear Algebra and Mathematical Structures subject. The slides are from the lectures and tutorials given by the professors.
+## 📚 Course Overview
+The course covers fundamental mathematical concepts that form the basis for computer science and engineering, with a focus on linear algebra and its applications.
 
-## Contact
+### Main topics:
+- Systems of linear equations and Gaussian elimination
+- Matrices and matrix operations
+- Determinants
+- Vector spaces and subspaces
+- Basis, dimension, and rank
+- Linear transformations and change of basis
+- Eigenvalues and eigenvectors
+- Diagonalization
+- Inner product spaces and orthogonality
 
-If you have any questions or suggestions about my repository, you can contact me at joseapadialmolina@gmail.com. Thank you for visiting my GitHub profile. 😊
+---
+
+## 📂 Repository Structure
+- `Apuntes/` → Additional material (cheat sheets, formula summaries)
+- `Ejercicios/` → Solved practice problems
+- `Transparencias/` → Lecture notes and theory summaries
+
+---
+
+## 📅 Academic Context
+- **Degree:** Bachelor’s in Computer Science (UGR)
+- **Year:** 1st year
+- **Semester:** 1st
+- **Department:** Mathematics
+
+---
+
+## 📬 Contact
+For questions or suggestions:  
+🔗 [GitHub Profile – josepadial](https://github.com/josepadial)
