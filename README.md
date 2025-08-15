@@ -35,6 +35,10 @@ The course covers fundamental mathematical concepts that form the basis for comp
 
 ---
 
+[![Back to Index](https://img.shields.io/badge/←%20Back_to_Index-2ea44f?style=for-the-badge)](https://github.com/josepadial-edu/bachelor-computer-science-index)
+
+---
+
 ## 📬 Contact
 For questions or suggestions:  
 🔗 [GitHub Profile – josepadial](https://github.com/josepadial)
